@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "Tomato sauce",
+      "category": "sauce",
+      "portions": 4,
+      "frozen_days_ago": 30,
+      "shelf_days": 120
+    },
+    {
+      "name": "Chicken portions",
+      "category": "protein",
+      "portions": 6,
+      "frozen_days_ago": 80,
+      "shelf_days": 90
+    },
+    {
+      "name": "Frozen peas",
+      "category": "vegetable",
+      "portions": 8,
+      "frozen_days_ago": 20,
+      "shelf_days": 180
+    }
+  ]
+}
